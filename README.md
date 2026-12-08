@@ -1,6 +1,6 @@
 # Estrategia de Pruebas
 
-Tarea de ISWZ2202 Diseño y Arquitectura de Software (UDLA): pruebas unitarias con Mockito y PIT, pruebas de integración con `@DataJpaTest` y Testcontainers, y pruebas de contrato con Pact y WireMock.
+Diseño y Arquitectura de Software (UDLA): pruebas unitarias con Mockito y PIT, pruebas de integración con `@DataJpaTest` y Testcontainers, y pruebas de contrato con Pact y WireMock.
 
 Para ejecutarlo se necesita JDK 21 y Docker encendido:
 
