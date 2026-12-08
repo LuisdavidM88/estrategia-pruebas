@@ -1,4 +1,4 @@
-# Estrategia de Pruebas — ISWZ2202 Diseño y Arquitectura de Software
+# Estrategia de Pruebas — Diseño y Arquitectura de Software
 
 Proyecto de la tarea **Estrategia de Pruebas** (UDLA). Reúne en un solo proyecto Maven los tres ejercicios de la consigna, cada uno en su propio paquete:
 
