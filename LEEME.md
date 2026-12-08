@@ -99,7 +99,7 @@ Contrato Pact generado por el consumidor.
 
 ## Declaración de uso de IA
 
-Se utilizó **Claude (Anthropic)** como herramienta de apoyo para generar una primera versión del código, de las pruebas y del borrador del informe. La aprobación del plan de trabajo, la preparación del entorno de ejecución y la revisión de los resultados se realizaron por cuenta propia; el detalle de lo decidido por criterio propio está en el informe.
+Se utilizó Claude (Anthropic) como herramienta de apoyo para la generación preliminar del código de los tres ejercicios. Las pruebas de funcionamiento fueron ejecutadas personalmente. Las decisiones finales sobre el desarrollo y los resultados del trabajo fueron tomadas de manera autónoma.
 
 ## Autor
 
