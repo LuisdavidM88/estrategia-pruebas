@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logs de las pruebas: solo advertencias, salvo las líneas que sirven como evidencia
+     (conexión a Docker, arranque del contenedor, migración de Flyway y versión de la base). -->
+<configuration>
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} %-5level %logger{0} - %msg%n</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <logger name="org.testcontainers.DockerClientFactory" level="INFO"/>
+    <logger name="tc.postgres:17-alpine" level="INFO"/>
+    <logger name="org.flywaydb.core.FlywayExecutor" level="INFO"/>
+    <logger name="org.flywaydb.core.internal.command.DbMigrate" level="INFO"/>
+
+    <root level="WARN">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+</configuration>
